@@ -1,0 +1,6 @@
+{
+  "name": "Al-Barakah Oleh-Oleh Mekkah",
+  "description": "Toko online oleh-oleh asli Mekkah dan Madinah menyediakan berbagai jenis kurma premium, air Zam-zam bersegel, perlengkapan ibadah, serta pembayaran transfer bank yang aman dan ramah lansia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
